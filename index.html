@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nati Chaitas | Site Reliability Engineer (SRE)</title>
+  <meta
+    name="description"
+    content="Resume and portfolio of Nati Chaitas (Netanel Chaitas), Site Reliability Engineer (SRE) specializing in Linux, Kubernetes, Cloud, Observability, and Automation."
+  />
+  <link rel="canonical" href="https://natich.net/" />
+  <meta property="og:title" content="Nati Chaitas | Site Reliability Engineer (SRE)" />
+  <meta
+    property="og:description"
+    content="Resume and portfolio of Nati Chaitas (Netanel Chaitas), Site Reliability Engineer (SRE) specializing in Linux, Kubernetes, Cloud, Observability, and Automation."
+  />
+  <meta property="og:url" content="https://natich.net/" />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Nati Chaitas",
+      "alternateName": ["Netanel Chaitas", "נתי חיטס"],
+      "jobTitle": "Site Reliability Engineer",
+      "url": "https://natich.net/",
+      "sameAs": [
+        "https://www.linkedin.com/in/nati-chaitas-5025",
+        "https://github.com/natich"
+      ]
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1017'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%2322c55e' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2322c55e'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Control Plane Top Bar -->
+  <header class="topbar" role="banner">
+    <div class="container topbar-inner">
+      <a class="brand" href="#overview" aria-label="Nati Chaitas home">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="brand-name">nati.chaitas</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-env">prod-sre</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="clock" id="live-clock" title="Local time in Tel Aviv (Asia/Jerusalem)">IL --:--:--</span>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <span class="icon-sun" aria-hidden="true">☀</span>
+          <span class="icon-moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- Hero / Overview -->
+    <section id="overview" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="status-pill">
+          <span class="status-dot pulse" aria-hidden="true"></span>
+          <span>ALL SYSTEMS OPERATIONAL</span>
+          <span class="pill-divider">•</span>
+          <span>TEL AVIV, IL</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-title">Nati Chaitas</h1>
+        <p class="hero-role">
+          Site Reliability Engineer <span class="accent">&amp;</span> DevOps
+        </p>
+        <p class="hero-summary">
+          Building reliable production infrastructure, automating workflows, and keeping
+          high-scale Kubernetes and Linux systems stable under pressure.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#highlights">View Highlights</a>
+          <button class="btn btn-secondary" id="copy-email-hero" type="button">Copy Email</button>
+          <a
+            class="btn btn-ghost"
+            href="https://www.linkedin.com/in/nati-chaitas-5025"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
+
+        <div class="hero-meta mono" aria-label="Quick profile metadata">
+          <span><strong class="meta-k">role:</strong> sre</span>
+          <span><strong class="meta-k">experience:</strong> 2018 – present</span>
+          <span><strong class="meta-k">focus:</strong> k8s · linux · observability · ci/cd · cloud · helm</span>
+        </div>
+      </div>
+
+      <!-- Compact Telemetry Snapshot -->
+      <aside class="panel telemetry-panel" aria-label="Career metrics snapshot">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span class="panel-dot green"></span>
+            <span class="mono">sre-metrics.dashboard</span>
+          </div>
+          <span class="mono muted" style="font-size: 0.7rem;">live</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Observability</span>
+            <span class="kpi-value green">5+ tools</span>
+            <span class="kpi-sub">Prom · Grafana · DataDog · Loki · </span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Cost Reduction</span>
+            <span class="kpi-value cyan">-40%</span>
+            <span class="kpi-sub">OSS migrations</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Live Sites</span>
+            <span class="kpi-value">23+</span>
+            <span class="kpi-sub">hybrid k8s</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Experience</span>
+            <span class="kpi-value">6+ yrs</span>
+            <span class="kpi-sub">K8s · Linux · IaC · Cloud · Networking</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Highlights Grid (Visual, Scannable) -->
+    <section id="highlights" class="section" aria-labelledby="highlights-heading">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker mono">// highlights</span>
+          <h2 id="highlights-heading">Key Outcomes</h2>
+        </div>
+      </div>
+
+      <div class="highlights-grid" id="highlights-grid"></div>
+    </section>
+
+    <!-- Experience Timeline (Concise) -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker mono">// timeline</span>
+          <h2 id="experience-heading">Experience</h2>
+        </div>
+        <div class="filter-bar" id="role-filters" role="group" aria-label="Filter experience by domain">
+          <button class="filter-pill is-active" data-filter="all" type="button">All</button>
+          <button class="filter-pill" data-filter="kubernetes" type="button">Kubernetes</button>
+          <button class="filter-pill" data-filter="observability" type="button">Observability</button>
+          <button class="filter-pill" data-filter="automation" type="button">Automation</button>
+          <button class="filter-pill" data-filter="networking" type="button">Networking</button>
+          <button class="filter-pill" data-filter="linux" type="button">Linux</button>
+        </div>
+      </div>
+
+      <div class="timeline" id="experience-list"></div>
+    </section>
+
+    <!-- Tech Stack & Certifications -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker mono">// stack</span>
+          <h2 id="skills-heading">Tools &amp; Certifications</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid" id="skills-grid"></div>
+
+      <div class="certs-panel panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span class="panel-dot cyan"></span>
+            <span class="mono">certifications</span>
+          </div>
+          <span class="mono muted">4 completed</span>
+        </div>
+        <div class="certs-grid" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="panel contact-panel">
+        <div class="contact-copy">
+          <span class="section-kicker mono">// contact</span>
+          <h2 id="contact-heading">Get in touch.</h2>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:nati@natich.net">Email Nati</a>
+            <button class="btn btn-secondary" id="copy-email-footer" type="button">Copy Address</button>
+            <a
+              class="btn btn-ghost"
+              href="https://www.linkedin.com/in/nati-chaitas-5025"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+          </div>
+        </div>
+
+        <dl class="contact-specs mono">
+          <div>
+            <dt>email</dt>
+            <dd><a href="mailto:nati@natich.net">nati@natich.net</a></dd>
+          </div>
+          <div>
+            <dt>linkedin</dt>
+            <dd>
+              <a
+                href="https://www.linkedin.com/in/nati-chaitas-5025"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                linkedin.com/in/nati-chaitas-5025
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt>location</dt>
+            <dd>Tel Aviv, IL</dd>
+          </div>
+          <div>
+            <dt>status</dt>
+            <dd class="green">open to SRE / DevOps</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner mono">
+      <span>&copy; <span id="footer-year">2026</span> Nati Chaitas</span>
+      <a href="#overview">back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
