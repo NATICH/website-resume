@@ -178,12 +178,58 @@ function showToast(message) {
   toastTimer = setTimeout(() => el.classList.remove("is-visible"), 2200);
 }
 
-async function copyEmail() {
+function fallbackCopy(text) {
+  const textarea = document.createElement("textarea");
+  textarea.value = text;
+  textarea.setAttribute("readonly", "");
+  textarea.style.position = "fixed";
+  textarea.style.top = "-9999px";
+  textarea.style.left = "-9999px";
+  document.body.appendChild(textarea);
+  textarea.focus();
+  textarea.select();
+  textarea.setSelectionRange(0, text.length);
+  let ok = false;
   try {
-    await navigator.clipboard.writeText(RESUME_DATA.email);
-    showToast(`Copied ${RESUME_DATA.email}`);
+    ok = document.execCommand("copy");
   } catch {
-    showToast(RESUME_DATA.email);
+    ok = false;
+  }
+  document.body.removeChild(textarea);
+  return ok;
+}
+
+async function copyEmail(event) {
+  const text = RESUME_DATA.email;
+  let copied = false;
+
+  if (navigator.clipboard && window.isSecureContext) {
+    try {
+      await navigator.clipboard.writeText(text);
+      copied = true;
+    } catch {
+      copied = false;
+    }
+  }
+
+  if (!copied) {
+    copied = fallbackCopy(text);
+  }
+
+  const btn = event?.currentTarget;
+  if (copied) {
+    showToast(`Copied ${text}`);
+    if (btn) {
+      const original = btn.dataset.label || btn.textContent;
+      btn.dataset.label = original;
+      btn.textContent = "Copied ✓";
+      clearTimeout(btn._copyTimer);
+      btn._copyTimer = setTimeout(() => {
+        btn.textContent = original;
+      }, 1800);
+    }
+  } else {
+    showToast(`Email: ${text}`);
   }
 }
 
@@ -306,6 +352,6 @@ document.addEventListener("DOMContentLoaded", () => {
   renderExperience();
   renderSkillsAndCerts();
 
-  $("#copy-email-hero").addEventListener("click", copyEmail);
-  $("#copy-email-footer").addEventListener("click", copyEmail);
+  $("#copy-email-hero")?.addEventListener("click", copyEmail);
+  $("#copy-email-footer")?.addEventListener("click", copyEmail);
 });
